@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Libertec Diagnóstico SEO</title>
+<meta name="claude:search" content="Diagnóstico de visibilidad en Google y en respuestas de inteligencia artificial de libertec.co, fintech colombiana de créditos de libranza, preparado por DataLab. Informe en cinco pasos con semáforo, hallazgos, causas, competencia, velocidad, valor de pauta, plan de 90 días y metas. En español e inglés.">
+<meta name="description" content="Diagnóstico SEO y de IA de libertec.co preparado por DataLab. En español e inglés.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: informe de agencia, claro y directo, para dueños de negocio.
+   IDEA: un tablero de diagnóstico que se lee en cinco pasos, del "hoy" al "qué hacemos".
+   PICTURE: semáforo con la nota de salud y escalera dolor → causa → solución.
+   COLOUR and TYPE: tinta casi negra, lima DataLab, rojo/ámbar/verde solo para el estado; Raleway + JetBrains Mono.
+   LAYOUT: barra de pasos fija, capítulos a todo el ancho, tarjetas en rejilla que se apilan en celular. */
+:root{color-scheme:light;--paper:#FFFFFF;--wash:#F4F6F0;--wash2:#EAEEE4;--line:#DEE3D7;--ink:#10150D;--ink2:#1E261A;--muted:#525C4C;--dim:#6B7463;--lime:#97EA3F;--lime-ink:#3B760B;--lime-wash:#EEF9DF;--red:#DE3F35;--red-ink:#B32A21;--red-wash:#FCEBE9;--red-line:#F3C3BE;--amber:#E39A12;--amber-ink:#8F5B00;--amber-wash:#FDF3DE;--amber-line:#F1D49A;--green:#2E9B45;--green-ink:#1F7A33;--green-wash:#E5F4E8;--grey:#B9C0B2;--on-dark:#C8D0C0;--nav:62px}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 Raleway,"Segoe UI",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip;font-variant-numeric:lining-nums}
+h1,h2,h3{margin:0;line-height:1.08;text-wrap:balance;letter-spacing:-.02em}
+p{margin:0}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,monospace}
+html:not(.en) x-en,html.en x-es{display:none!important}
+.wrap{max-width:1120px;margin:0 auto;padding:0 max(16px,4vw) 80px}
+.eyebrow{display:inline-flex;gap:8px;align-items:center;font:500 12px "JetBrains Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--lime-ink)}
+.stp{background:var(--ink);color:#fff;border-radius:5px;padding:2px 7px}
+.lead{font-size:clamp(17px,1.9vw,19px);color:var(--muted);max-width:66ch}
+.note{font:12px/1.6 "JetBrains Mono",monospace;color:var(--dim);max-width:110ch}
+.hl{background:linear-gradient(transparent 60%,var(--lime) 60%)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.topbar{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.tb{max-width:1280px;margin:0 auto;min-height:var(--nav);padding:8px max(16px,3vw);display:flex;align-items:center;gap:14px}
+.logo{font-weight:900;letter-spacing:.16em;font-size:14px;text-decoration:none;flex:none}
+.logo b{background:var(--lime);padding:1px 4px;border-radius:3px}
+.steps{flex:1;display:flex;gap:2px;justify-content:center;list-style:none;margin:0;padding:0;overflow-x:auto}
+.steps a{display:flex;align-items:center;gap:7px;padding:8px 10px;border-radius:12px;text-decoration:none;font-size:13.5px;font-weight:700;color:var(--muted);white-space:nowrap}
+.steps a:hover{background:var(--wash)}
+.steps .n{width:24px;height:24px;border-radius:50%;display:grid;place-items:center;border:1.5px solid var(--grey);font:700 11.5px "JetBrains Mono",monospace}
+.steps li.on a{background:var(--ink);color:#fff}
+.steps li.on .n{border-color:var(--lime);color:var(--lime)}
+.steps li.done .n{background:var(--lime);border-color:var(--lime);color:var(--ink)}
+.lang{display:inline-flex;gap:2px;padding:3px;border:1px solid var(--line);border-radius:99px;flex:none}
+.lang button{border:0;background:none;border-radius:99px;padding:6px 9px;font:700 12px "JetBrains Mono",monospace;color:var(--muted)}
+.lang button[aria-pressed=true]{background:var(--ink);color:var(--lime)}
+@media(max-width:1000px){.steps li:not(.on) .sl{display:none}}
+@media(max-width:600px){.logo{display:none}.steps{justify-content:flex-start}}
+</style>
+<header class="topbar">
+  <div class="tb">
+    <a class="logo" href="#top">DATA<b>LAB</b></a>
+    <ol class="steps" id="steps">
+      <li><a href="#s1"><span class="n">1</span><span class="sl"><x-es>¿Cómo está hoy?</x-es><x-en>Where it stands</x-en></span></a></li>
+      <li><a href="#s2"><span class="n">2</span><span class="sl"><x-es>¿Qué pasa?</x-es><x-en>What happens</x-en></span></a></li>
+      <li><a href="#s3"><span class="n">3</span><span class="sl"><x-es>¿Por qué?</x-es><x-en>Why</x-en></span></a></li>
+      <li><a href="#s4"><span class="n">4</span><span class="sl"><x-es>¿Contra quién?</x-es><x-en>Against whom</x-en></span></a></li>
+      <li><a href="#s5"><span class="n">5</span><span class="sl"><x-es>¿Qué hacemos?</x-es><x-en>What we do</x-en></span></a></li>
+    </ol>
+    <div class="lang" role="group" aria-label="Idioma"><button id="bes" aria-pressed="true">ES</button><button id="ben" aria-pressed="false">EN</button></div>
+  </div>
+</header>
+
+<main class="wrap" id="top">
+
+<style>
+.hero{display:grid;grid-template-columns:1.45fr 1fr;gap:40px;align-items:center;padding:44px 0 24px}
+.hero h1{font-size:clamp(30px,3.4vw,46px);font-weight:900;margin-top:14px}
+.hero .lead{margin-top:18px}
+.meta{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+.meta span{font:12px "JetBrains Mono",monospace;color:var(--muted);background:var(--wash);border-radius:6px;padding:4px 9px}
+.verdict{background:var(--wash);border-radius:24px;padding:26px;display:grid;grid-template-columns:auto 1fr;gap:24px;align-items:center}
+.light{background:var(--ink);border-radius:40px;padding:14px 12px;display:flex;flex-direction:column;gap:10px;width:76px}
+.lamp{width:52px;height:52px;border-radius:50%;background:#2A3027}
+.lamp.r{background:var(--red);box-shadow:0 0 22px 2px rgba(222,63,53,.65)}
+.vstate{display:inline-flex;align-self:flex-start;gap:8px;align-items:center;background:var(--red);color:#fff;font-weight:800;font-size:13px;letter-spacing:.06em;text-transform:uppercase;border-radius:99px;padding:5px 12px}
+.score{font-size:clamp(64px,8vw,88px);font-weight:900;line-height:.9;letter-spacing:-.04em}
+.score small{font-size:.3em;color:var(--muted);font-weight:700;letter-spacing:0}
+.vt{display:flex;flex-direction:column;gap:8px}
+.vt p{color:var(--muted);font-size:15px;line-height:1.45}
+.scale{position:relative;margin-top:10px}
+.track{display:grid;grid-template-columns:55fr 15fr 30fr;height:10px;border-radius:99px;overflow:hidden}
+.track i:nth-child(1){background:var(--red)}.track i:nth-child(2){background:var(--amber)}.track i:nth-child(3){background:var(--green)}
+.mk{position:absolute;top:-10px;width:4px;height:30px;border-radius:2px;background:var(--ink);box-shadow:0 0 0 2px var(--wash);transform:translateX(-50%)}
+.count{display:flex;gap:6px 14px;flex-wrap:wrap;font:12.5px "JetBrains Mono",monospace;color:var(--muted)}
+.count i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:5px}
+@media(max-width:900px){.hero{grid-template-columns:1fr}}
+@media(max-width:600px){.verdict{grid-template-columns:1fr}.light{flex-direction:row;width:auto}.lamp{width:40px;height:40px}}
+</style>
+<section class="hero">
+  <div>
+    <span class="eyebrow"><x-es>Diagnóstico SEO y de IA · libertec.co</x-es><x-en>SEO and AI diagnosis · libertec.co</x-en></span>
+    <h1><x-es>Libertec existe para quien ya la conoce. Para quien busca un crédito de libranza, todavía no.</x-es><x-en>Libertec exists for people who already know it. For people looking for a payroll loan, not yet.</x-en></h1>
+    <p class="lead"><x-es>Medimos cómo aparece Libertec cuando un empleado o un área de recursos humanos (RR. HH.) busca libranza en Google y le pregunta a la inteligencia artificial (IA). Este informe se lee en cinco pasos: cómo está hoy, qué pasa, por qué, contra quién compite y qué hacemos en 90 días.</x-es><x-en>We measured how Libertec shows up when an employee or a human resources (HR) team searches for payroll loans on Google and asks artificial intelligence (AI). The report reads in five steps: where it stands, what happens, why, who it competes with and what we do in 90 days.</x-en></p>
+    <div class="meta"><span>Google Colombia · <x-es>español</x-es><x-en>Spanish</x-en></span><span><x-es>Datos del 9 de diciembre de 2026</x-es><x-en>Data from December 9, 2026</x-en></span><span>FINANCIALTECH S.A.S.</span></div>
+  </div>
+  <div class="verdict">
+    <div class="light" aria-hidden="true"><span class="lamp r"></span><span class="lamp"></span><span class="lamp"></span></div>
+    <div class="vt">
+      <span class="vstate"><x-es>Rojo</x-es><x-en>Red</x-en></span>
+      <div class="score">24<small>/100</small></div>
+      <b><x-es>Salud SEO: visible solo por su nombre</x-es><x-en>SEO health: visible only by name</x-en></b>
+      <div class="scale" aria-hidden="true"><div class="track"><i></i><i></i><i></i></div><span class="mk" style="left:24%"></span></div>
+      <p><x-es>De seis indicadores, cuatro están en rojo, uno en amarillo y uno en verde.</x-es><x-en>Of six indicators, four are red, one amber and one green.</x-en></p>
+      <div class="count"><span><i style="background:var(--red)"></i>4</span><span><i style="background:var(--amber)"></i>1</span><span><i style="background:var(--green)"></i>1</span></div>
+    </div>
+  </div>
+</section>
+
+<style>
+section.chap{padding-top:72px;display:flex;flex-direction:column;gap:24px}
+.chap-h{display:flex;flex-direction:column;gap:12px}
+.chap-h h2{font-size:clamp(26px,3.5vw,40px);font-weight:900;max-width:28ch}
+.act{margin-top:40px;border-radius:28px;padding:clamp(24px,4.6vw,46px);display:grid;grid-template-columns:auto 1fr;gap:10px clamp(18px,3.4vw,36px);align-items:center}
+.act .an{font:900 clamp(76px,11vw,128px)/.78 Raleway,sans-serif;letter-spacing:-.05em}
+.act .ak{font:600 12px "JetBrains Mono",monospace;letter-spacing:.12em;text-transform:uppercase}
+.act .aq{font-size:clamp(30px,4.6vw,52px);font-weight:900;margin-top:8px;display:block}
+.act p{font-size:clamp(16px,1.8vw,19px);color:var(--ink2);margin-top:10px;max-width:56ch;line-height:1.45}
+.a1{background:var(--wash)}.a2{background:var(--red-wash)}.a2 .an,.a2 .ak{color:var(--red)}.a3{background:var(--amber-wash)}.a3 .an,.a3 .ak{color:var(--amber-ink)}.a4{background:var(--wash)}.a5{background:var(--lime-wash)}.a5 .an,.a5 .ak{color:var(--lime-ink)}
+.means{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:start;border-top:2px solid var(--ink);padding-top:16px;max-width:900px}
+.means span{font:11px "JetBrains Mono",monospace;letter-spacing:.1em;text-transform:uppercase;background:var(--ink);color:#fff;padding:4px 8px;border-radius:5px;white-space:nowrap}
+.means p{font-size:clamp(17px,2vw,20px);font-weight:700;line-height:1.4}
+.board{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.ind{border:1px solid var(--line);border-radius:16px;padding:16px 18px 16px 22px;display:grid;grid-template-columns:auto 1fr;gap:4px 14px;position:relative;overflow:hidden}
+.ind::before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px}
+.ind[data-c=r]::before{background:var(--red)}.ind[data-c=a]::before{background:var(--amber)}.ind[data-c=g]::before{background:var(--green)}
+.dot{width:14px;height:14px;border-radius:50%;margin-top:5px;grid-row:span 3}
+.ind[data-c=r] .dot{background:var(--red);box-shadow:0 0 0 5px var(--red-wash)}.ind[data-c=a] .dot{background:var(--amber);box-shadow:0 0 0 5px var(--amber-wash)}.ind[data-c=g] .dot{background:var(--green);box-shadow:0 0 0 5px var(--green-wash)}
+.ind .k{font:11px "JetBrains Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.ind .v{font-size:30px;font-weight:900;line-height:1.05}
+.ind .t{font-size:14px;color:var(--muted);line-height:1.45}
+@media(max-width:900px){.board{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.board{grid-template-columns:1fr}.act{grid-template-columns:1fr}.means{grid-template-columns:1fr}}
+</style>
+<div class="act a1" id="s1"><span class="an">1</span><div><span class="ak"><x-es>Paso 1</x-es><x-en>Step 1</x-en></span><span class="aq"><x-es>¿Cómo está hoy?</x-es><x-en>Where does it stand?</x-en></span><p><x-es>Seis indicadores con semáforo. Rojo: frena el negocio. Amarillo: hay que vigilarlo. Verde: ya funciona.</x-es><x-en>Six traffic-light indicators. Red: holds the business back. Amber: watch it. Green: already works.</x-en></p></div></div>
+<section class="chap">
+  <div class="board">
+    <div class="ind" data-c="r"><span class="dot"></span><span class="k"><x-es>Búsquedas sin la marca</x-es><x-en>Non-brand searches</x-en></span><span class="v">1</span><span class="t"><x-es>palabra en los primeros 100 resultados de Google, en el puesto 41 y ajena al negocio («moneytech»). Tráfico estimado: menos de 1 visita al mes.</x-es><x-en>keyword in Google's top 100, at position 41 and unrelated to the business ("moneytech"). Estimated traffic: under 1 visit a month.</x-en></span></div>
+    <div class="ind" data-c="r"><span class="dot"></span><span class="k"><x-es>Respuestas de IA</x-es><x-en>AI answers</x-en></span><span class="v">1 <x-es>de</x-es><x-en>of</x-en> 5</span><span class="t"><x-es>preguntas de compra en ChatGPT nombran a Libertec, sin enlace y en una tabla secundaria. Dos competidoras salen en 4 de 6.</x-es><x-en>buying questions in ChatGPT name Libertec, with no link, in a side table. Two competitors appear in 4 of 6.</x-en></span></div>
+    <div class="ind" data-c="r"><span class="dot"></span><span class="k"><x-es>Contenido</x-es><x-en>Content</x-en></span><span class="v">181</span><span class="t"><x-es>palabras en la portada, sin título principal (H1). El último artículo del blog es de diciembre de 2020.</x-es><x-en>words on the home page, with no main heading (H1). The last blog post dates from December 2020.</x-en></span></div>
+    <div class="ind" data-c="r"><span class="dot"></span><span class="k"><x-es>Enlaces que llegan</x-es><x-en>Inbound links</x-en></span><span class="v">65 %</span><span class="t"><x-es>de las páginas que enlazan son directorios automáticos (.xyz, .online, .site…). Hay 98 enlaces rotos.</x-es><x-en>of linking pages are automated directories (.xyz, .online, .site…). There are 98 broken links.</x-en></span></div>
+    <div class="ind" data-c="a"><span class="dot"></span><span class="k"><x-es>Marca</x-es><x-en>Brand</x-en></span><span class="v">140</span><span class="t"><x-es>búsquedas al mes de «libertec». Sale primero, pero con la página «Gracias» y un PDF; la IA de Google la confunde con otras cinco empresas.</x-es><x-en>monthly searches for "libertec". It ranks first, but with the "Thank you" page and a PDF; Google's AI mixes it up with five other companies.</x-en></span></div>
+    <div class="ind" data-c="g"><span class="dot"></span><span class="k"><x-es>Base técnica</x-es><x-en>Technical base</x-en></span><span class="v">92/100</span><span class="t"><x-es>en la revisión técnica de la portada: HTTPS, cortafuegos, mapa del sitio y canónica en orden; carga en 1,0 s en computador.</x-es><x-en>in the home page technical check: HTTPS, firewall, sitemap and canonical in order; loads in 1.0 s on desktop.</x-en></span></div>
+  </div>
+  <div class="means"><span><x-es>Qué significa</x-es><x-en>What it means</x-en></span><p><x-es>La casa está bien construida, pero no tiene vitrina: Google y la IA no tienen qué mostrar cuando alguien pregunta por libranza.</x-es><x-en>The house is well built but has no shop window: Google and AI have nothing to show when someone asks about payroll loans.</x-en></p></div>
+</section>
+
+<style>
+.scn{border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.scn table{width:100%;border-collapse:collapse;font-size:14.5px}
+.scn th,.scn td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--line);vertical-align:middle}
+.scn tr:last-child td{border-bottom:0}
+.scn thead th{font:600 11px "JetBrains Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);background:var(--wash)}
+.scn td small{display:block;color:var(--muted);font-size:12.5px}
+.scn td.v{font:700 15px "JetBrains Mono",monospace;text-align:right;white-space:nowrap}
+.scn .s{color:var(--red-ink)}.scn .c{color:var(--lime-ink);background:var(--lime-wash)}
+.scroll{overflow-x:auto}
+.find{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:24px;align-items:start;border-top:1px solid var(--line);padding-top:28px}
+.find h3{font-size:clamp(21px,2.4vw,27px);font-weight:900}
+.find .fx{display:flex;flex-direction:column;gap:12px}
+.find .fx p{color:var(--ink2);font-size:15.5px}
+.tag{align-self:flex-start;font:700 11px "JetBrains Mono",monospace;letter-spacing:.1em;text-transform:uppercase;background:var(--red);color:#fff;padding:3px 9px;border-radius:99px}
+.gm{border:1px solid var(--line);border-radius:20px;padding:18px;display:flex;flex-direction:column;gap:10px;box-shadow:0 18px 40px -24px rgba(16,21,13,.35)}
+.gq{border:1px solid var(--line);border-radius:99px;padding:8px 16px;font-size:14px;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.gai{background:var(--wash);border:2px solid var(--ink);border-radius:14px;padding:14px;font-size:13.5px;color:var(--ink2);display:flex;flex-direction:column;gap:6px}
+.gai b{font-size:12px;font-family:"JetBrains Mono",monospace;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font:600 12px "JetBrains Mono",monospace;background:#fff;border:1px solid var(--line);border-radius:6px;padding:3px 8px}
+.serp{display:flex;flex-direction:column;gap:8px}
+.serp div{border-left:3px solid var(--line);padding-left:10px;display:flex;flex-direction:column;gap:1px}
+.serp div.bad{border-color:var(--red)}
+.serp small{font:11px "JetBrains Mono",monospace;color:var(--dim);overflow-wrap:anywhere}
+.serp b{font-size:14px;color:#2A44B8;font-weight:600}
+.miss{border:2px dashed var(--red-line);border-radius:12px;padding:12px 14px;background:var(--red-wash);font-size:13.5px}
+.miss b{display:block;font:700 13px "JetBrains Mono",monospace;color:var(--red-ink)}
+.aiq{display:flex;flex-direction:column;gap:8px}
+.aiq div{display:grid;grid-template-columns:1fr auto auto auto;gap:8px;align-items:center;font-size:13.5px;border-bottom:1px solid var(--line);padding-bottom:8px}
+.aiq .h{font:600 10.5px "JetBrains Mono",monospace;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.aiq i{font-style:normal;font:700 12px "JetBrains Mono",monospace;width:34px;text-align:center;border-radius:6px;padding:2px 0}
+.y{background:var(--lime-wash);color:var(--lime-ink)}.n{background:var(--red-wash);color:var(--red-ink)}.p{background:var(--amber-wash);color:var(--amber-ink)}
+@media(max-width:900px){.find{grid-template-columns:1fr}}
+</style>
+<div class="act a2" id="s2"><span class="an">2</span><div><span class="ak"><x-es>Paso 2</x-es><x-en>Step 2</x-en></span><span class="aq"><x-es>¿Qué está pasando?</x-es><x-en>What is happening?</x-en></span><p><x-es>Tres hallazgos explican la nota y un cuadro muestra hacia dónde va cada camino.</x-es><x-en>Three findings explain the score and a table shows where each path leads.</x-en></p></div></div>
+<section class="chap">
+  <div class="scn scroll">
+    <table>
+      <thead><tr><th><x-es>Indicador</x-es><x-en>Indicator</x-en></th><th style="text-align:right"><x-es>Hoy</x-es><x-en>Today</x-en></th><th style="text-align:right"><x-es>Día 90 sin hacer nada</x-es><x-en>Day 90, doing nothing</x-en></th><th style="text-align:right"><x-es>Día 90 con el plan</x-es><x-en>Day 90 with the plan</x-en></th></tr></thead>
+      <tbody>
+        <tr><td><x-es>Visitas al mes desde Google sin la marca</x-es><x-en>Monthly non-brand visits from Google</x-en><small><x-es>Búsquedas de libranza y crédito por nómina</x-es><x-en>Payroll-loan searches</x-en></small></td><td class="v">0</td><td class="v s">0</td><td class="v c">≈ 110</td></tr>
+        <tr><td><x-es>Valor de ese tráfico si se comprara en pauta</x-es><x-en>Value of that traffic if bought as ads</x-en></td><td class="v">US$ 1</td><td class="v s">US$ 1</td><td class="v c">US$ 99</td></tr>
+        <tr><td><x-es>Preguntas en ChatGPT que nombran a Libertec</x-es><x-en>ChatGPT questions that name Libertec</x-en><small><x-es>Las mismas seis preguntas</x-es><x-en>Same six questions</x-en></small></td><td class="v">2 / 6</td><td class="v s">2 / 6</td><td class="v c">4 / 6</td></tr>
+        <tr><td><x-es>Reseñas en la ficha de Google</x-es><x-en>Google Business Profile reviews</x-en></td><td class="v">0</td><td class="v s">0</td><td class="v c">≥ 10</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="note"><x-es>«Sin hacer nada» supone que el sitio sigue como está: sin contenido nuevo no hay de dónde salgan posiciones. «Con el plan» supone puestos 8 a 10 en las búsquedas medianas (2 % de clics). Son estimaciones, no promesas.</x-es><x-en>"Doing nothing" assumes the site stays as it is: with no new content there is nowhere for rankings to come from. "With the plan" assumes positions 8–10 on mid-sized searches (2% click rate). These are estimates, not promises.</x-en></p>
+
+  <div class="find">
+    <div class="fx">
+      <span class="tag"><x-es>Hallazgo 1</x-es><x-en>Finding 1</x-en></span>
+      <h3><x-es>Quien busca «crédito de libranza» no encuentra a Libertec</x-es><x-en>People searching "crédito de libranza" don't find Libertec</x-en></h3>
+      <p><x-es>«Crédito de libranza» se busca unas 2.400 veces al mes en Colombia y «qué es un crédito de libranza», otras 1.900. En ninguna aparece Libertec en los primeros 100 resultados. La respuesta de IA de Google arriba de todo cita a bancos (Caja Social, Bancolombia, Finandina, BBVA) y, debajo, la primera página la completan publicaciones de Facebook e Instagram y fintech pequeñas con un blog activo.</x-es><x-en>"Crédito de libranza" gets about 2,400 searches a month in Colombia and "qué es un crédito de libranza" another 1,900. Libertec is not in the top 100 for either. Google's AI answer at the top cites banks (Caja Social, Bancolombia, Finandina, BBVA), and the rest of page one is Facebook and Instagram posts and small fintechs with an active blog.</x-en></p>
+      <p><x-es>Lo bueno: ninguna fintech es dueña de esa búsqueda. El espacio está abierto para quien explique mejor.</x-es><x-en>The good news: no fintech owns that search. The space is open to whoever explains it best.</x-en></p>
+    </div>
+    <figure class="gm" style="margin:0">
+      <div class="gq">crédito de libranza</div>
+      <div class="gai"><b><x-es>Respuesta de IA de Google cita a</x-es><x-en>Google AI answer cites</x-en></b><div class="chips"><span>Banco Caja Social</span><span>Bancolombia</span><span>Banco Finandina</span><span>BBVA</span><span>Banco de Bogotá</span></div></div>
+      <div class="serp">
+        <div><small>facebook.com · Finsocial</small><b><x-es>Créditos de libranza para reportados…</x-es><x-en>Payroll loans for people with bad credit…</x-en></b></div>
+        <div><small>multicreditossmart.com</small><b>¿Qué es una libranza? - Educación Financiera</b></div>
+        <div><small>credimatch24.com › Blog</small><b>Crédito de libranza en Colombia: qué es y ventajas</b></div>
+      </div>
+      <div class="miss"><b>libertec.co</b><x-es>No aparece en los primeros 100 resultados.</x-es><x-en>Not in the top 100 results.</x-en></div>
+    </figure>
+  </div>
+
+  <div class="find">
+    <div class="fx">
+      <span class="tag"><x-es>Hallazgo 2</x-es><x-en>Finding 2</x-en></span>
+      <h3><x-es>Hasta quien busca «libertec» recibe una imagen confusa</x-es><x-en>Even people searching "libertec" get a confusing picture</x-en></h3>
+      <p><x-es>La búsqueda del nombre (140 al mes, con picos de 260 en mayo) sí lleva al sitio, pero Google muestra primero la página «Gracias» del formulario, luego un PDF de protección de datos, la página de quejas (PQR) y artículos de 2019 y 2020. La IA de Google abre diciendo que el nombre corresponde a varias empresas y pone a Libertec al lado de un bróker de trading y un fabricante coreano de colchones.</x-es><x-en>The name search (140 a month, peaking at 260 in May) does lead to the site, but Google first shows the form's "Thank you" page, then a data-protection PDF, the complaints page and 2019–2020 posts. Google's AI opens by saying the name belongs to several companies and lists Libertec next to a trading broker and a Korean mattress maker.</x-en></p>
+      <p><x-es>La ficha de Google dice «Consultora financiera» y no tiene ni una reseña.</x-es><x-en>The Google profile says "Financial consultant" and has no reviews.</x-en></p>
+    </div>
+    <figure class="gm" style="margin:0">
+      <div class="gq">libertec</div>
+      <div class="gai"><b><x-es>IA de Google: «corresponde a varias empresas»</x-es><x-en>Google AI: "belongs to several companies"</x-en></b><div class="chips"><span>Libertech Colombia</span><span>Libertec</span><span>Libertex</span><span>Libertech Corp.</span><span>LiberTech</span><span>Libertech Agro</span></div></div>
+      <div class="serp">
+        <div class="bad"><small>libertec.co › gracias</small><b>Gracias</b></div>
+        <div class="bad"><small>libertec.co › uploads › HABEAS-DATA-V2</small><b>Aviso de Privacidad LiberTec</b></div>
+        <div class="bad"><small>libertec.co › pqr</small><b>PQR</b></div>
+        <div><small>libertec.co › 2019/12/10</small><b>LiberTec y Kompensity se unen para KO-OPERAR</b></div>
+      </div>
+    </figure>
+  </div>
+
+  <div class="find">
+    <div class="fx">
+      <span class="tag"><x-es>Hallazgo 3</x-es><x-en>Finding 3</x-en></span>
+      <h3><x-es>ChatGPT recomienda a otras fintech y duda de Libertec</x-es><x-en>ChatGPT recommends other fintechs and has doubts about Libertec</x-en></h3>
+      <p><x-es>Le hicimos seis preguntas con búsqueda web. En las cinco de compra, Libertec sale una sola vez, sin enlace, en una tabla de «otras para investigar». En la de RR. HH. sobre convenios de libranza salen ocho fintech y ninguna es Libertec.</x-es><x-en>We asked six questions with web search on. Across the five buying questions, Libertec appears once, unlinked, in an "others to look into" table. In the HR question about payroll-loan agreements, eight fintechs appear and none is Libertec.</x-en></p>
+      <p><x-es>Cuando se pregunta directamente si Libertec es confiable, la respuesta es «confiabilidad por verificar»: señala que la tarifa de estructuración no es reembolsable y que no pudo confirmar su registro como operador de libranza (RUNEOL, Registro Único Nacional de Entidades Operadoras de Libranza).</x-es><x-en>Asked directly whether Libertec is trustworthy, the answer is "trustworthiness to be verified": it flags that the structuring fee is non-refundable and that it could not confirm its payroll-loan operator registration (RUNEOL, Colombia's national registry of payroll-loan operators).</x-en></p>
+    </div>
+    <div class="gm">
+      <div class="aiq">
+        <div class="h"><span><x-es>Pregunta a ChatGPT</x-es><x-en>ChatGPT question</x-en></span><span>LT</span><span>MI</span><span>AL</span></div>
+        <div><span><x-es>Fintech de libranza para empresas privadas</x-es><x-en>Payroll-loan fintechs for private companies</x-en></span><i class="p">½</i><i class="y">✓</i><i class="y">✓</i></div>
+        <div><span><x-es>Libranza en línea para empleado en Bogotá</x-es><x-en>Online payroll loan for a Bogotá employee</x-en></span><i class="n">✗</i><i class="y">✓</i><i class="y">✓</i></div>
+        <div><span><x-es>RR. HH.: convenios de libranza como beneficio</x-es><x-en>HR: payroll-loan agreements as a benefit</x-en></span><i class="n">✗</i><i class="y">✓</i><i class="y">✓</i></div>
+        <div><span><x-es>Mejor libranza sin codeudor, sector privado</x-es><x-en>Best payroll loan with no co-signer, private sector</x-en></span><i class="n">✗</i><i class="n">✗</i><i class="n">✗</i></div>
+        <div><span><x-es>Mi empresa no tiene convenio, ¿quién me presta?</x-es><x-en>My employer has no agreement, who lends to me?</x-en></span><i class="n">✗</i><i class="y">✓</i><i class="y">✓</i></div>
+        <div><span><x-es>¿Libertec es confiable?</x-es><x-en>Is Libertec trustworthy?</x-en></span><i class="p">!</i><i class="n">–</i><i class="n">–</i></div>
+      </div>
+      <p class="note">LT = Libertec · MI = Millete · AL = ALMI Financiera. ½ = <x-es>mención sin enlace</x-es><x-en>unlinked mention</x-en>; ! = <x-es>citada con advertencias</x-es><x-en>cited with warnings</x-en>.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.chains{display:flex;flex-direction:column;gap:26px}
+.chain{display:grid;grid-template-columns:minmax(0,.8fr) 26px minmax(0,1.25fr) 26px minmax(0,1fr);align-items:stretch}
+.arr{display:grid;place-items:center;color:var(--grey);font-size:20px;font-weight:800}
+.cc{border-radius:20px;padding:20px;display:flex;flex-direction:column;gap:10px}
+.cc .tg{align-self:flex-start;font:700 11px "JetBrains Mono",monospace;letter-spacing:.1em;text-transform:uppercase;padding:3px 9px;border-radius:99px}
+.pain{background:var(--red-wash);border:1.5px solid var(--red-line)}.pain .tg{background:var(--red);color:#fff}
+.pain b.n2{font-size:clamp(40px,5vw,54px);font-weight:900;line-height:.95;color:var(--red)}
+.pain p{font-size:16px;font-weight:700;line-height:1.35}
+.cause{background:var(--amber-wash);border:1.5px solid var(--amber-line)}.cause .tg{background:var(--amber);color:var(--ink)}
+.cause h3{font-size:19px;font-weight:900;line-height:1.2}
+.cause p,.fix p{font-size:14.5px;color:var(--ink2);line-height:1.5}
+.cause ul{margin:0;padding-left:18px;font-size:13.5px;color:var(--ink2)}
+.fix{background:var(--lime-wash);border:1.5px solid #CDEBAA}.fix .tg{background:var(--lime);color:var(--ink)}
+@media(max-width:900px){.chain{grid-template-columns:1fr}.arr{height:28px;transform:rotate(90deg)}}
+</style>
+<div class="act a3" id="s3"><span class="an">3</span><div><span class="ak"><x-es>Paso 3</x-es><x-en>Step 3</x-en></span><span class="aq"><x-es>¿Por qué pasa?</x-es><x-en>Why does it happen?</x-en></span><p><x-es>Cada fila va del síntoma a la causa y de la causa a lo que hay que hacer.</x-es><x-en>Each row goes from symptom to cause, and from cause to what to do.</x-en></p></div></div>
+<section class="chap">
+  <div class="chains">
+    <div class="chain">
+      <div class="cc pain"><span class="tg"><x-es>Síntoma</x-es><x-en>Symptom</x-en></span><b class="n2">0</b><p><x-es>búsquedas de libranza donde aparece</x-es><x-en>payroll-loan searches where it appears</x-en></p></div>
+      <div class="arr">→</div>
+      <div class="cc cause"><span class="tg"><x-es>Causa</x-es><x-en>Cause</x-en></span><h3><x-es>La portada no dice qué ofrece ni con qué condiciones</x-es><x-en>The home page doesn't say what it offers or on what terms</x-en></h3>
+        <ul><x-es><li>Sin título principal (H1); título de pestaña «Inicio - Libertec» (17 caracteres).</li><li>181 palabras; la última edición es de febrero de 2022.</li><li>Ni la portada ni «Beneficios» (unas 75 palabras, sobre Kompensity) dicen montos, plazos ni requisitos.</li><li>Las 5 imágenes no tienen texto alternativo.</li></x-es><x-en><li>No main heading (H1); tab title "Inicio - Libertec" (17 characters).</li><li>181 words; last edited in February 2022.</li><li>Neither the home page nor "Benefits" (about 75 words, about Kompensity) gives amounts, terms or requirements.</li><li>None of the 5 images has alt text.</li></x-en></ul></div>
+      <div class="arr">→</div>
+      <div class="cc fix"><span class="tg"><x-es>Solución</x-es><x-en>Fix</x-en></span><p><x-es>Reescribir la portada como página del producto: H1 «Crédito de libranza para empleados de empresas privadas», 600 palabras o más con montos, plazos, requisitos, tiempos de respuesta y preguntas frecuentes, más datos estructurados.</x-es><x-en>Rewrite the home page as the product page: H1 "Payroll loans for private-company employees", 600+ words with amounts, terms, requirements, response times and FAQs, plus structured data.</x-en></p></div>
+    </div>
+    <div class="chain">
+      <div class="cc pain"><span class="tg"><x-es>Síntoma</x-es><x-en>Symptom</x-en></span><b class="n2">0 <x-es>de</x-es><x-en>of</x-en> 8</b><p><x-es>fintech que ChatGPT recomienda a RR. HH.</x-es><x-en>fintechs ChatGPT recommends to HR</x-en></p></div>
+      <div class="arr">→</div>
+      <div class="cc cause"><span class="tg"><x-es>Causa</x-es><x-en>Cause</x-en></span><h3><x-es>No hay página para la empresa que firma el convenio</x-es><x-en>There is no page for the company that signs the agreement</x-en></h3>
+        <ul><x-es><li>El crédito exige convenio con el empleador (lo dice «Ayuda»), pero nada le habla al gerente de RR. HH.</li><li>No hay lista de empresas aliadas, simulador ni paso a paso para «mi empresa no tiene convenio».</li><li>Millete, por ejemplo, tiene /empresas/ con requisitos para empresas privadas.</li></x-es><x-en><li>Loans require an employer agreement (the Help page says so), but nothing speaks to the HR manager.</li><li>No partner list, no calculator and no step-by-step for "my employer has no agreement".</li><li>Millete, for instance, has an /empresas/ page with requirements for private companies.</li></x-en></ul></div>
+      <div class="arr">→</div>
+      <div class="cc fix"><span class="tg"><x-es>Solución</x-es><x-en>Fix</x-en></span><p><x-es>Crear «Libranza para empresas» (beneficio de bienestar, costo cero, cómo se integra con la nómina, obligaciones del empleador) y «Mi empresa no tiene convenio», más un simulador de cuota.</x-es><x-en>Build "Payroll loans for companies" (wellbeing benefit, zero cost, payroll integration, employer duties) and "My employer has no agreement", plus a payment calculator.</x-en></p></div>
+    </div>
+    <div class="chain">
+      <div class="cc pain"><span class="tg"><x-es>Síntoma</x-es><x-en>Symptom</x-en></span><b class="n2">!</b><p><x-es>«confiabilidad por verificar» en ChatGPT</x-es><x-en>"trustworthiness to be verified" in ChatGPT</x-en></p></div>
+      <div class="arr">→</div>
+      <div class="cc cause"><span class="tg"><x-es>Causa</x-es><x-en>Cause</x-en></span><h3><x-es>Las señales de confianza no se pueden comprobar</x-es><x-en>Trust signals can't be checked</x-en></h3>
+        <ul><x-es><li>Afirma estar en el RUNEOL, pero no muestra el número ni el enlace a la consulta.</li><li>La tarifa de estructuración se menciona sin un ejemplo en pesos.</li><li>Ficha de Google sin reseñas y con la categoría «Consultora financiera».</li><li>La IA de Google la mezcla con empresas de nombre parecido.</li></x-es><x-en><li>It claims RUNEOL registration but shows no number or lookup link.</li><li>The structuring fee is mentioned with no peso example.</li><li>Google profile with no reviews and the category "Financial consultant".</li><li>Google's AI mixes it with similarly named companies.</li></x-en></ul></div>
+      <div class="arr">→</div>
+      <div class="cc fix"><span class="tg"><x-es>Solución</x-es><x-en>Fix</x-en></span><p><x-es>Página de transparencia (vigilancia, RUNEOL con número, tasa vigente, tarifa con ejemplo), datos estructurados de la organización con NIT y redes, categoría correcta en la ficha y reseñas de clientes con crédito pagado.</x-es><x-en>A transparency page (supervisor, RUNEOL number, current rate, fee with an example), organization structured data with tax ID and social profiles, the right profile category and reviews from customers with paid-off loans.</x-en></p></div>
+    </div>
+    <div class="chain">
+      <div class="cc pain"><span class="tg"><x-es>Síntoma</x-es><x-en>Symptom</x-en></span><b class="n2">2020</b><p><x-es>año del último artículo</x-es><x-en>year of the last post</x-en></p></div>
+      <div class="arr">→</div>
+      <div class="cc cause"><span class="tg"><x-es>Causa</x-es><x-en>Cause</x-en></span><h3><x-es>El blog se detuvo y quedó contenido de prueba</x-es><x-en>The blog stopped and test content was left behind</x-en></h3>
+        <ul><x-es><li>7 entradas, la última del 3 de diciembre de 2020.</li><li>Sigue publicada la «entrada de muestra» de 2019 y la página de autor «SuperLibertec».</li><li>Millete publicó su guía «Qué es un crédito de libranza» en octubre de 2026 y ya entra en los primeros 40.</li></x-es><x-en><li>7 posts, the last one on December 3, 2020.</li><li>The 2019 "sample post" and the "SuperLibertec" author page are still live.</li><li>Millete published its "What is a payroll loan" guide in October 2026 and is already in the top 40.</li></x-en></ul></div>
+      <div class="arr">→</div>
+      <div class="cc fix"><span class="tg"><x-es>Solución</x-es><x-en>Fix</x-en></span><p><x-es>Dos guías al mes que respondan lo que se busca (qué es la libranza, cuánto se puede descontar, libranza o libre inversión), borrar el contenido de prueba y redirigir lo viejo.</x-es><x-en>Two guides a month that answer real searches (what a payroll loan is, how much can be deducted, payroll loan vs. personal loan), delete test content and redirect old posts.</x-en></p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.xray{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.xr{border:1px solid var(--line);border-radius:18px;padding:20px;display:flex;flex-direction:column;gap:10px}
+.xr .k{font:11px "JetBrains Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.xr .big{font-size:clamp(34px,4.2vw,46px);font-weight:900;line-height:1}
+.xr p{font-size:14.5px;color:var(--muted);line-height:1.45}
+.sbar{display:flex;height:30px;border-radius:9px;overflow:hidden;background:var(--wash)}
+.sbar i{display:block;height:100%}
+.rivals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.rv{border:1px solid var(--line);border-radius:18px;padding:18px;display:flex;flex-direction:column;gap:10px}
+.rv.me{border:2px solid var(--ink)}
+.rv .hd{display:flex;gap:12px;align-items:center}
+.ini{width:44px;height:44px;border-radius:11px;background:var(--wash);display:grid;place-items:center;font:800 15px "JetBrains Mono",monospace;flex:none}
+.rv.me .ini{background:var(--ink);color:var(--lime)}
+.rv b{font-size:18px;font-weight:900}
+.rv small{display:block;font:12px "JetBrains Mono",monospace;color:var(--muted)}
+.st{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;border-top:1px solid var(--line);padding-top:10px}
+.st strong{display:block;font-size:21px;font-weight:900}
+.st span{font-size:12.5px;color:var(--muted)}
+.speed{background:var(--ink);color:#fff;border-radius:28px;padding:clamp(22px,4vw,40px);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.speed h3{grid-column:1/-1;font-size:clamp(22px,3vw,32px);font-weight:900}
+.speed h3 em{font-style:normal;color:#FF8A80}
+.speed div{background:var(--ink2);border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:4px}
+.speed strong{font:700 clamp(24px,3vw,32px)/1 "JetBrains Mono",monospace}
+.speed small{font-size:12.5px;color:var(--on-dark);line-height:1.35}
+@media(max-width:900px){.xray,.rivals{grid-template-columns:1fr 1fr}.speed{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.xray,.rivals,.speed{grid-template-columns:1fr}}
+</style>
+<div class="act a4" id="s4"><span class="an">4</span><div><span class="ak"><x-es>Paso 4</x-es><x-en>Step 4</x-en></span><span class="aq"><x-es>¿Contra quién compite?</x-es><x-en>Who does it compete with?</x-en></span><p><x-es>Radiografía del sitio, dos fintech que la IA ya recomienda y la velocidad en celular.</x-es><x-en>Site X-ray, two fintechs AI already recommends, and mobile speed.</x-en></p></div></div>
+<section class="chap">
+  <div class="xray">
+    <div class="xr"><span class="k"><x-es>Páginas en el mapa del sitio</x-es><x-en>Pages in the sitemap</x-en></span><span class="big">17</span><p><x-es>10 páginas y 7 entradas. Ninguna está escrita para una búsqueda concreta de libranza.</x-es><x-en>10 pages and 7 posts. None is written for a specific payroll-loan search.</x-en></p></div>
+    <div class="xr"><span class="k"><x-es>Quién enlaza a Libertec</x-es><x-en>Who links to Libertec</x-en></span><div class="sbar" aria-hidden="true"><i style="width:65%;background:var(--red)"></i><i style="width:35%;background:var(--grey)"></i></div><p><x-es>De 232 páginas que enlazan, unas 150 son directorios automáticos de dominios .xyz, .online, .website, .site y .space. 98 enlaces apuntan a páginas que ya no existen.</x-es><x-en>Of 232 linking pages, about 150 are automated directories on .xyz, .online, .website, .site and .space domains. 98 links point to pages that no longer exist.</x-en></p></div>
+    <div class="xr"><span class="k"><x-es>Activos que ya tiene</x-es><x-en>Assets it already has</x-en></span><span class="big">3</span><p><x-es>Página de Ayuda con 12 preguntas (unas 1.300 palabras), ficha en Colombia Fintech y proceso de certificación como Empresa B. Hay que ponerlos a trabajar.</x-es><x-en>A Help page with 12 FAQs (about 1,300 words), a Colombia Fintech listing and a B Corp certification in progress. They need to be put to work.</x-en></p></div>
+  </div>
+
+  <div class="rivals">
+    <div class="rv me"><div class="hd"><span class="ini">LT</span><div><b>Libertec</b><small>libertec.co</small></div></div><div class="st"><div><strong>≈ 0</strong><span><x-es>visitas al mes</x-es><x-en>visits / month</x-en></span></div><div><strong>1</strong><span><x-es>palabra en Google</x-es><x-en>Google keyword</x-en></span></div><div><strong>163</strong><span><x-es>dominios que enlazan</x-es><x-en>linking domains</x-en></span></div><div><strong>2 / 6</strong><span>ChatGPT</span></div></div></div>
+    <div class="rv"><div class="hd"><span class="ini">MI</span><div><b>Millete</b><small>millete.co</small></div></div><div class="st"><div><strong>≈ 21</strong><span><x-es>visitas al mes</x-es><x-en>visits / month</x-en></span></div><div><strong>11</strong><span><x-es>palabras en Google</x-es><x-en>Google keywords</x-en></span></div><div><strong>104</strong><span><x-es>dominios que enlazan</x-es><x-en>linking domains</x-en></span></div><div><strong>4 / 6</strong><span>ChatGPT</span></div></div></div>
+    <div class="rv"><div class="hd"><span class="ini">AL</span><div><b>ALMI Financiera</b><small>almifinanciera.com</small></div></div><div class="st"><div><strong>≈ 3.576</strong><span><x-es>visitas al mes</x-es><x-en>visits / month</x-en></span></div><div><strong>9</strong><span><x-es>palabras en Google</x-es><x-en>Google keywords</x-en></span></div><div><strong>215</strong><span><x-es>dominios que enlazan</x-es><x-en>linking domains</x-en></span></div><div><strong>4 / 6</strong><span>ChatGPT</span></div></div></div>
+  </div>
+  <div class="means"><span><x-es>La lección</x-es><x-en>The lesson</x-en></span><p><x-es>ALMI no gana por posiciones genéricas: casi todo su tráfico viene de su nombre («almi financiera» pasó de 3.600 a 12.100 búsquedas al mes en un año). Ganó explicando su producto con claridad, y eso es lo que la IA cita. Libertec tiene más enlaces que Millete; le falta qué mostrar.</x-es><x-en>ALMI doesn't win on generic rankings: almost all its traffic comes from its name ("almi financiera" went from 3,600 to 12,100 monthly searches in a year). It won by explaining its product clearly, and that is what AI quotes. Libertec has more links than Millete; what it lacks is something to show.</x-en></p></div>
+
+  <div class="speed">
+    <h3><x-es>En computador carga rápido; en celular, <em>el texto principal tarda 3,7 s</em></x-es><x-en>Fast on desktop; on mobile <em>the main content takes 3.7 s</em></x-en></h3>
+    <div><strong>3,7 s</strong><small><x-es>pintura del contenido más grande (LCP, Largest Contentful Paint) en celular, laboratorio; Google recomienda menos de 2,5 s</x-es><x-en>Largest Contentful Paint (LCP) on mobile, lab test; Google recommends under 2.5 s</x-en></small></div>
+    <div><strong>13,7 s</strong><small><x-es>hasta que la página responde a toques en celular</x-es><x-en>until the page responds to taps on mobile</x-en></small></div>
+    <div><strong>651 KB</strong><small><x-es>de código JavaScript que se descarga sin usarse</x-es><x-en>of JavaScript downloaded but unused</x-en></small></div>
+    <div><strong>1,0 s</strong><small><x-es>LCP en computador: en verde</x-es><x-en>Desktop LCP: green</x-en></small></div>
+  </div>
+  <p class="note"><x-es>Los datos reales de usuarios de Chrome también marcan la carga en celular como lenta. Las otras empresas aparecen con sus iniciales en lugar de sus logos.</x-es><x-en>Real-user Chrome data also rates mobile loading as slow. Other companies are shown by their initials instead of their logos.</x-en></p>
+</section>
+
+<style>
+.money{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.mt{border-radius:16px;padding:18px 20px;display:flex;flex-direction:column;gap:6px}
+.mt .k{font:11px "JetBrains Mono",monospace;letter-spacing:.1em;text-transform:uppercase}
+.mt b{font-size:clamp(30px,4vw,44px);font-weight:900;line-height:1}
+.mt span{font-size:14px;color:var(--muted)}
+.ma{background:var(--red-wash)}.ma .k{color:var(--red)}.mb{background:var(--lime-wash)}.mb .k{color:var(--lime-ink)}.mc{background:var(--wash)}.mc .k{color:var(--muted)}
+.kw{width:100%;border-collapse:collapse;font-size:14.5px}
+.kw th,.kw td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left}
+.kw th{font:600 11px "JetBrains Mono",monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);background:var(--wash)}
+.kw td.r,.kw th.r{text-align:right;font-family:"JetBrains Mono",monospace;white-space:nowrap}
+.kw tfoot td{font-weight:800;border-bottom:0}
+.gantt{display:flex;flex-direction:column;gap:14px}
+.ph{display:grid;grid-template-columns:150px 1fr;gap:16px;border:1px solid var(--line);border-radius:18px;padding:18px}
+.ph .w{font:700 12px "JetBrains Mono",monospace;color:var(--lime-ink);letter-spacing:.06em}
+.ph .w b{display:block;font:900 22px Raleway,sans-serif;color:var(--ink);letter-spacing:-.01em;margin-top:4px}
+.ph ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px;font-size:15px;color:var(--ink2)}
+.okr{border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.okr-h{background:var(--ink);color:#fff;padding:18px 22px;display:flex;flex-direction:column;gap:6px}
+.okr-h span{font:11px "JetBrains Mono",monospace;letter-spacing:.12em;color:var(--lime);text-transform:uppercase}
+.okr-h b{font-size:clamp(19px,2.4vw,24px);font-weight:800;line-height:1.25}
+.kr{display:grid;grid-template-columns:56px 1fr 110px 24px 110px;gap:12px;align-items:center;padding:14px 22px;border-top:1px solid var(--line)}
+.kr .id{font:700 12px "JetBrains Mono",monospace;color:var(--lime-ink)}
+.kr .d{font-weight:700;font-size:15px;line-height:1.3}
+.kr .d small{display:block;color:var(--muted);font-weight:500;font-size:12.5px}
+.kr .now{font:700 14px "JetBrains Mono",monospace;color:var(--red);text-align:right}
+.kr .to{color:var(--dim);text-align:center}
+.kr .goal{font:700 14px "JetBrains Mono",monospace;color:var(--lime-ink);background:var(--lime-wash);border-radius:6px;padding:4px 8px;text-align:center}
+.closer{margin-top:64px;background:var(--ink);color:#fff;border-radius:28px;padding:clamp(30px,6vw,60px) clamp(22px,5vw,56px);display:flex;flex-direction:column;align-items:center;text-align:center;gap:18px}
+.closer h2{font-size:clamp(28px,4.2vw,44px);font-weight:900;max-width:24ch}
+.closer p{font-size:17px;color:var(--on-dark);max-width:62ch}
+.closer ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;max-width:860px;width:100%;text-align:left}
+.closer li{background:var(--ink2);border-radius:14px;padding:14px 16px;font-size:14.5px;color:#DDE3D6}
+.closer li b{display:block;color:var(--lime);font:700 11px "JetBrains Mono",monospace;letter-spacing:.1em;margin-bottom:4px}
+@media(max-width:900px){.money{grid-template-columns:1fr}.closer ul{grid-template-columns:1fr}}
+@media(max-width:600px){.ph{grid-template-columns:1fr}.kr{grid-template-columns:1fr 1fr;gap:6px 12px}.kr .id,.kr .d{grid-column:1/-1}.kr .to{display:none}.kr .now{text-align:left}}
+</style>
+<div class="act a5" id="s5"><span class="an">5</span><div><span class="ak"><x-es>Paso 5</x-es><x-en>Step 5</x-en></span><span class="aq"><x-es>¿Qué hacemos?</x-es><x-en>What do we do?</x-en></span><p><x-es>Lo que vale el tráfico que hoy se pierde, el plan de 90 días y las metas para medirlo.</x-es><x-en>What the lost traffic is worth, the 90-day plan and the targets to measure it.</x-en></p></div></div>
+<section class="chap">
+  <div class="money">
+    <div class="mt ma"><span class="k"><x-es>Hoy</x-es><x-en>Today</x-en></span><b>US$ 1</b><span><x-es>al mes: lo que costaría en Google Ads el tráfico orgánico actual</x-es><x-en>a month: what current organic traffic would cost in Google Ads</x-en></span></div>
+    <div class="mt mb"><span class="k"><x-es>Día 90</x-es><x-en>Day 90</x-en></span><b>US$ 99</b><span><x-es>al mes, con puestos 8 a 10 en ocho búsquedas de libranza (2 % de clics)</x-es><x-en>a month, with positions 8–10 on eight payroll-loan searches (2% click rate)</x-en></span></div>
+    <div class="mt mc"><span class="k"><x-es>Techo</x-es><x-en>Ceiling</x-en></span><b>US$ 1.234</b><span><x-es>al mes, en los tres primeros puestos de nueve búsquedas (15 % de clics)</x-es><x-en>a month, in the top three for nine searches (15% click rate)</x-en></span></div>
+  </div>
+  <div class="scroll"><table class="kw">
+    <thead><tr><th><x-es>Búsqueda</x-es><x-en>Search</x-en></th><th class="r"><x-es>Al mes</x-es><x-en>Monthly</x-en></th><th class="r"><x-es>Costo por clic (CPC)</x-es><x-en>Cost per click (CPC)</x-en></th><th class="r"><x-es>Día 90</x-es><x-en>Day 90</x-en></th><th class="r"><x-es>Techo</x-es><x-en>Ceiling</x-en></th></tr></thead>
+    <tbody>
+      <tr><td>crédito de libranza</td><td class="r">2.400</td><td class="r">US$ 0,98</td><td class="r">US$ 47</td><td class="r">US$ 353</td></tr>
+      <tr><td>qué es un crédito de libranza</td><td class="r">1.900</td><td class="r">US$ 0,84</td><td class="r">US$ 32</td><td class="r">US$ 239</td></tr>
+      <tr><td>crédito por libranza</td><td class="r">590</td><td class="r">US$ 0,87</td><td class="r">US$ 10</td><td class="r">US$ 77</td></tr>
+      <tr><td>préstamos por libranza</td><td class="r">260</td><td class="r">US$ 0,84</td><td class="r">US$ 4</td><td class="r">US$ 33</td></tr>
+      <tr><td>préstamo por nómina</td><td class="r">90</td><td class="r">US$ 0,82</td><td class="r">US$ 2</td><td class="r">US$ 11</td></tr>
+      <tr><td>crédito para empleados</td><td class="r">90</td><td class="r">US$ 0,83</td><td class="r">US$ 2</td><td class="r">US$ 11</td></tr>
+      <tr><td>préstamos para empleados</td><td class="r">50</td><td class="r">US$ 1,14</td><td class="r">US$ 1</td><td class="r">US$ 9</td></tr>
+      <tr><td>crédito por nómina</td><td class="r">50</td><td class="r">US$ 1,33</td><td class="r">US$ 1</td><td class="r">US$ 10</td></tr>
+      <tr><td>libranza <small style="color:var(--muted)">(<x-es>solo techo</x-es><x-en>ceiling only</x-en>)</small></td><td class="r">3.600</td><td class="r">US$ 0,91</td><td class="r">–</td><td class="r">US$ 491</td></tr>
+    </tbody>
+    <tfoot><tr><td><x-es>Total</x-es><x-en>Total</x-en></td><td class="r">9.030</td><td class="r"></td><td class="r">US$ 99</td><td class="r">US$ 1.234</td></tr></tfoot>
+  </table></div>
+  <p class="note"><x-es>Valor = búsquedas al mes × porcentaje de clics según el puesto × costo por clic de Google Ads. Las filas se redondean por separado. Es lo que costaría comprar esas visitas en pauta, no un ingreso.</x-es><x-en>Value = monthly searches × click rate for the position × Google Ads cost per click. Rows are rounded separately. It is what those visits would cost as ads, not revenue.</x-en></p>
+
+  <div class="gantt">
+    <div class="ph"><div class="w"><x-es>Días 1 a 30</x-es><x-en>Days 1–30</x-en><b><x-es>Ordenar la casa</x-es><x-en>Put the house in order</x-en></b></div><ul><x-es><li>Portada nueva con H1, título y descripción, 600 palabras o más con montos, plazos, requisitos y preguntas frecuentes; texto alternativo en imágenes.</li><li>Sacar de Google la página «Gracias», los PDF y la página de autor; borrar la «entrada de muestra» y redirigir lo viejo.</li><li>Datos estructurados de organización (NIT, dirección, redes), de producto financiero y de preguntas frecuentes.</li><li>Ficha de Google: categoría de servicio de préstamos y primeras reseñas de clientes con crédito pagado.</li></x-es><x-en><li>New home page with H1, title and description, 600+ words with amounts, terms, requirements and FAQs; alt text on images.</li><li>Remove the "Thank you" page, PDFs and author page from Google; delete the "sample post" and redirect old URLs.</li><li>Organization (tax ID, address, social), financial product and FAQ structured data.</li><li>Google profile: loan-service category and first reviews from customers with paid-off loans.</li></x-en></ul></div>
+    <div class="ph"><div class="w"><x-es>Días 31 a 60</x-es><x-en>Days 31–60</x-en><b><x-es>Hablarle a quien decide</x-es><x-en>Speak to the decision makers</x-en></b></div><ul><x-es><li>Página «Libranza para empresas» para RR. HH. y página «Mi empresa no tiene convenio».</li><li>Simulador de cuota y página de transparencia: vigilancia, RUNEOL con número, tasa vigente y tarifa de estructuración con un ejemplo.</li><li>Guía completa «Qué es un crédito de libranza» (Ley 1527 de 2012, límite del 50 %, ejemplos) y una segunda guía al mes.</li></x-es><x-en><li>"Payroll loans for companies" page for HR and a "My employer has no agreement" page.</li><li>Payment calculator and a transparency page: supervisor, RUNEOL number, current rate and structuring fee with an example.</li><li>Full "What is a payroll loan" guide (Law 1527 of 2012, 50% limit, examples) and a second guide each month.</li></x-en></ul></div>
+    <div class="ph"><div class="w"><x-es>Días 61 a 90</x-es><x-en>Days 61–90</x-en><b><x-es>Ganar autoridad y velocidad</x-es><x-en>Earn authority and speed</x-en></b></div><ul><x-es><li>Rechazar ante Google los enlaces de directorios automáticos y recuperar los 98 enlaces rotos con redirecciones.</li><li>Actualizar la ficha de Colombia Fintech con enlace, publicar el avance de Empresa B y dos artículos en LinkedIn.</li><li>Celular: quitar el JavaScript sin uso de Divi y la redirección de 630 ms para bajar el LCP de 2,5 s.</li><li>Repetir las seis preguntas en ChatGPT y la medición en Google para comparar con hoy.</li></x-es><x-en><li>Disavow automated-directory links in Google and recover the 98 broken links with redirects.</li><li>Update the Colombia Fintech listing with a link, publish the B Corp progress and two LinkedIn articles.</li><li>Mobile: remove Divi's unused JavaScript and the 630 ms redirect to bring LCP under 2.5 s.</li><li>Rerun the six ChatGPT questions and the Google measurement to compare with today.</li></x-en></ul></div>
+  </div>
+
+  <div class="okr">
+    <div class="okr-h"><span><x-es>Objetivo y resultados clave (OKR, Objectives and Key Results)</x-es><x-en>Objectives and Key Results (OKR)</x-en></span><b><x-es>Que Libertec aparezca cuando un empleado o un área de RR. HH. busca libranza para empresa privada</x-es><x-en>Make Libertec show up when an employee or HR team looks for private-sector payroll loans</x-en></b></div>
+    <div class="kr"><span class="id">KR1</span><span class="d"><x-es>Palabras en los primeros 100 de Google</x-es><x-en>Keywords in Google's top 100</x-en><small><x-es>Y al menos 5 de libranza en el top 20</x-es><x-en>And at least 5 payroll-loan ones in the top 20</x-en></small></span><span class="now">1</span><span class="to">→</span><span class="goal">30</span></div>
+    <div class="kr"><span class="id">KR2</span><span class="d"><x-es>Preguntas de ChatGPT que nombran a Libertec</x-es><x-en>ChatGPT questions naming Libertec</x-en><small><x-es>Con enlace al sitio</x-es><x-en>With a link to the site</x-en></small></span><span class="now">2 / 6</span><span class="to">→</span><span class="goal">4 / 6</span></div>
+    <div class="kr"><span class="id">KR3</span><span class="d"><x-es>Reseñas en la ficha de Google</x-es><x-en>Google profile reviews</x-en><small><x-es>Con la categoría corregida</x-es><x-en>With the category fixed</x-en></small></span><span class="now">0</span><span class="to">→</span><span class="goal">10</span></div>
+    <div class="kr"><span class="id">KR4</span><span class="d"><x-es>Palabras en la portada</x-es><x-en>Words on the home page</x-en><small><x-es>Con H1 y preguntas frecuentes</x-es><x-en>With H1 and FAQs</x-en></small></span><span class="now">181</span><span class="to">→</span><span class="goal">600</span></div>
+    <div class="kr"><span class="id">KR5</span><span class="d"><x-es>LCP en celular</x-es><x-en>Mobile LCP</x-en><small><x-es>Prueba de laboratorio de Google</x-es><x-en>Google lab test</x-en></small></span><span class="now">3,7 s</span><span class="to">→</span><span class="goal">&lt; 2,5 s</span></div>
+  </div>
+  <p class="note"><x-es>Las solicitudes de crédito que lleguen desde Google se medirán en Google Analytics 4 desde el primer mes, para tener una línea base.</x-es><x-en>Loan applications coming from Google will be tracked in Google Analytics 4 from month one, to set a baseline.</x-en></p>
+
+  <div class="closer">
+    <span class="eyebrow" style="color:var(--lime)"><x-es>En resumen</x-es><x-en>In short</x-en></span>
+    <h2><x-es>El espacio de la libranza en línea está abierto. Hay que ocuparlo antes que otros.</x-es><x-en>The online payroll-loan space is open. It needs to be taken before others do.</x-en></h2>
+    <p><x-es>Libertec tiene buena base técnica, más enlaces que Millete y opera desde 2019. Lo que le falta es contenido que Google y la IA puedan mostrar y señales de confianza que se puedan comprobar.</x-es><x-en>Libertec has a solid technical base, more links than Millete and has operated since 2019. What it lacks is content Google and AI can show, and trust signals that can be checked.</x-en></p>
+    <ul>
+      <li><b><x-es>PRIMERO</x-es><x-en>FIRST</x-en></b><x-es>Portada como página del producto.</x-es><x-en>Home page as the product page.</x-en></li>
+      <li><b><x-es>LUEGO</x-es><x-en>THEN</x-en></b><x-es>Página para empresas y página de transparencia.</x-es><x-en>Companies page and transparency page.</x-en></li>
+      <li><b><x-es>SIEMPRE</x-es><x-en>ALWAYS</x-en></b><x-es>Dos guías al mes y medición de IA mensual.</x-es><x-en>Two guides a month and monthly AI tracking.</x-en></li>
+    </ul>
+  </div>
+</section>
+
+<style>
+.annex{margin-top:56px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.annex summary{padding:18px 2px;cursor:pointer;font-weight:900;font-size:18px}
+.annex dl{margin:0 0 20px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px}
+.annex dl div{padding:12px 0;border-top:1px solid var(--line)}
+.annex dt{font-weight:800}
+.annex dd{margin:0;font-size:14.5px;color:var(--muted)}
+.annex ul{font-size:14px;color:var(--muted);padding-left:18px;margin:0 0 20px}
+footer{margin-top:24px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+@media(max-width:600px){.annex dl{grid-template-columns:1fr}}
+</style>
+<details class="annex">
+  <summary><x-es>Glosario y fuentes</x-es><x-en>Glossary and sources</x-en></summary>
+  <dl>
+    <div><dt>SEO</dt><dd><x-es>Optimización para motores de búsqueda (Search Engine Optimization): lo que se hace para aparecer en Google sin pagar.</x-es><x-en>Search Engine Optimization: what is done to show up on Google without paying.</x-en></dd></div>
+    <div><dt>H1</dt><dd><x-es>Título principal de una página (Heading 1). Le dice a Google de qué trata.</x-es><x-en>A page's main heading (Heading 1). It tells Google what the page is about.</x-en></dd></div>
+    <div><dt>LCP</dt><dd><x-es>Pintura del contenido más grande (Largest Contentful Paint): cuánto tarda en verse lo principal.</x-es><x-en>Largest Contentful Paint: how long the main content takes to appear.</x-en></dd></div>
+    <div><dt>CPC</dt><dd><x-es>Costo por clic (Cost Per Click) que se paga en Google Ads.</x-es><x-en>Cost Per Click paid in Google Ads.</x-en></dd></div>
+    <div><dt>RUNEOL</dt><dd><x-es>Registro Único Nacional de Entidades Operadoras de Libranza.</x-es><x-en>Colombia's national registry of payroll-loan operators.</x-en></dd></div>
+    <div><dt><x-es>Datos estructurados</x-es><x-en>Structured data</x-en></dt><dd><x-es>Código invisible que le explica a Google y a la IA quién es la empresa y qué ofrece.</x-es><x-en>Invisible code that tells Google and AI who the company is and what it offers.</x-en></dd></div>
+  </dl>
+  <ul>
+    <li><x-es>DataForSEO (9 de diciembre de 2026): volumen y CPC de Google Ads, tráfico estimado, palabras clave y posiciones, enlaces, resultados de Google en vivo desde Bogotá y respuestas de ChatGPT con búsqueda web (seis preguntas).</x-es><x-en>DataForSEO (December 9, 2026): Google Ads volume and CPC, estimated traffic, keywords and rankings, links, live Google results from Bogotá and ChatGPT answers with web search (six questions).</x-en></li>
+    <li><x-es>PageSpeed de Google vía Ubersuggest para la velocidad; revisión técnica de la portada con DataForSEO; mapa del sitio y páginas de libertec.co.</x-es><x-en>Google PageSpeed via Ubersuggest for speed; home page technical check with DataForSEO; libertec.co sitemap and pages.</x-en></li>
+    <li><x-es>Las cifras de tráfico son estimaciones de herramientas externas; los datos reales están en Google Search Console y Google Analytics del cliente.</x-es><x-en>Traffic figures are third-party estimates; real data lives in the client's Google Search Console and Google Analytics.</x-en></li>
+  </ul>
+</details>
+
+<footer class="note"><span><x-es>Preparado por DataLab · wearedatalab.com</x-es><x-en>Prepared by DataLab · wearedatalab.com</x-en></span><span><x-es>Versión 1.0 · 9 de diciembre de 2026</x-es><x-en>Version 1.0 · December 9, 2026</x-en></span></footer>
+</main>
+
+<script>
+{
+  const root=document.documentElement,bes=document.getElementById('bes'),ben=document.getElementById('ben');
+  const setLang=l=>{root.classList.toggle('en',l==='en');root.lang=l;bes.setAttribute('aria-pressed',l==='es');ben.setAttribute('aria-pressed',l==='en');try{localStorage.setItem('lt-lang',l)}catch(e){}};
+  bes.addEventListener('click',()=>setLang('es'));ben.addEventListener('click',()=>setLang('en'));
+  try{const s=localStorage.getItem('lt-lang');if(s)setLang(s)}catch(e){}
+  const items=[...document.querySelectorAll('#steps li')],ids=['s1','s2','s3','s4','s5'];
+  const mark=()=>{let cur=-1;ids.forEach((id,i)=>{const el=document.getElementById(id);if(el&&el.getBoundingClientRect().top<window.innerHeight*0.4)cur=i});items.forEach((li,i)=>{li.classList.toggle('on',i===cur);li.classList.toggle('done',i<cur)})};
+  window.addEventListener('scroll',mark,{passive:true});mark();
+}
+</script>
+</body>
+</html>
